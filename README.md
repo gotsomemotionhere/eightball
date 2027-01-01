@@ -15,3 +15,5 @@
 <p align="center">It knows all the answers. Or does it?</p>
 
 <p align="center"><a href="INSTALL.md#install-from-source">Build locally</a> &nbsp; · &nbsp; <a href="mac/BUILD.md#codex-status">Privacy</a> &nbsp; · &nbsp; <a href="INSTALL.md#verify-the-downloads">Checksums</a></p>
+
+<p align="center"><sub>The <a href="LICENSE">MIT License</a> covers all original Eightball code, artwork, animations, documentation and media, including <a href="https://github.com/gotsomemotionhere/eightball/releases/tag/v1.0">v1.0</a>.</sub></p>
