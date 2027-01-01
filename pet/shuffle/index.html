@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Eightball · Pet shuffler</title>
+  <style>{{style.css}}</style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="19" fill="currentColor"/>
+        <circle cx="20" cy="20" r="11" fill="#fff"/>
+        <text x="20" y="26" text-anchor="middle" font-size="17" font-family="Arial,sans-serif" font-weight="bold" fill="currentColor">8</text>
+      </svg>Eightball</div>
+      <span class="mono status">Works offline</span>
+    </header>
+    <div class="grid">
+      <section class="stage" aria-label="Pet preview">
+        <div class="top mono"><span>Idle preview</span><span id="number"></span></div>
+        <div class="display">
+          <svg class="road" viewBox="0 0 460 340" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-30 312 C50 250 93 345 140 270 S137 144 239 164 S368 207 364 115 S391 64 484 5" />
+            <circle cx="364" cy="115" r="5"/><circle cx="140" cy="270" r="5"/>
+          </svg>
+          <canvas width="192" height="208" aria-hidden="true"></canvas>
+        </div>
+        <div id="answer" aria-live="polite" aria-atomic="true"></div>
+      </section>
+      <section class="choices">
+        <h1>Pick a <em>fortune.</em></h1>
+        <p>Shuffle through {{count}} predictions. The one you save repeats while your pet is idle.</p>
+        <div class="actions">
+          <button id="shuffle" class="blue" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c5 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3.5-2 4.8-3.8m4.4-4.4C15.5 8 17 6 19 6h2m-3-3 3 3-3 3"/></svg>
+            Shuffle
+          </button>
+          <button id="classic" aria-pressed="false" disabled>Classic</button>
+        </div>
+        <h2 class="mono">Save this pet</h2>
+        <button id="desktop" class="save" disabled>Desktop <span>ZIP</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        </button>
+        <button id="web" class="save" disabled>ChatGPT web <span>PNG</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        </button>
+        <p id="message" role="status">Loading preview…</p>
+      </section>
+    </div>
+    <details>
+      <summary>How to install</summary>
+      <div class="steps">
+        <p><strong>Desktop</strong>Unzip and copy the <code>eightball</code> folder into <code>~/.codex/pets/</code> or your custom <code>CODEX_HOME/pets/</code>. Back up any previous copy first. In Settings → Pets, refresh and select Eightball. Type <code>/pet</code> to show it.</p>
+        <p><strong>ChatGPT web</strong>In Settings → Personalization → Pet → Select pet, choose Upload pet and select the downloaded PNG. This option depends on your account and workspace.</p>
+      </div>
+    </details>
+    <noscript>Enable JavaScript in your browser to use the offline shuffler.</noscript>
+  </main>
+  <script type="application/json" id="assets">{{data}}</script>
+  <script>{{engine.js}}</script>
+  <script>{{app.js}}</script>
+</body>
+</html>

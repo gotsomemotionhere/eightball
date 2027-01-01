@@ -1,0 +1,10 @@
+format = "UDZO"
+size = "24M"
+files = ["Eightball.app"]
+symlinks = {"Applications": "/Applications"}
+icon = "Eightball.app/Contents/Resources/Orb.icns"
+window_rect = ((180, 180), (640, 380))
+background = "window.png"
+icon_size = 104
+text_size = 13
+icon_locations = {"Eightball.app": (164, 185), "Applications": (476, 185)}

@@ -1,0 +1,7 @@
+{
+  "id": "eightball",
+  "displayName": "Eightball",
+  "description": "A pocket oracle with a habit of changing its mind.",
+  "spritesheetPath": "spritesheet.png",
+  "spriteVersionNumber": 2
+}

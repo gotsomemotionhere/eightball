@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+  --ink: #1e2436;
+  --blue: #174adf;
+  --rule: #d4d2c9;
+  --muted: #555b69;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #f8f6ef;
+}
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center }
+main { width: min(900px, 91vw); padding: 36px 0 }
+header, .brand, .top, .actions, button { display: flex; align-items: center }
+header, .top { justify-content: space-between }
+.brand { font-weight: 710; letter-spacing: -.05em; font-size: 24px; gap: 9px }
+.brand svg { width: 33px; color: var(--blue) }
+.mono { font: 600 11px/1.4 "SFMono-Regular", Consolas, monospace; letter-spacing: .108em; text-transform: uppercase }
+.status { color: var(--muted) }
+.status::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #34734f; vertical-align: 1px }
+.grid { display: grid; grid-template-columns: 1.07fr 1fr; gap: clamp(32px, 6vw, 74px); margin: 32px 0 }
+.stage { display: flex; flex-direction: column; position: relative; overflow: hidden; background: #e5ebfa; border: 1px solid #d5deef; border-radius: 22px }
+.top { color: #394f82; margin: 23px 24px 0 }
+.display { position: relative; flex: 1; min-height: 255px; overflow: hidden }
+.road { width: 100%; height: 100%; fill: none; stroke: #aec1ec; stroke-width: 1.5; position: absolute; inset: 0 }
+.road path { stroke-dasharray: 6 7 }
+.road circle { fill: #e5ebfa; stroke: #6591e4; stroke-width: 2 }
+canvas { width: 310px; height: auto; position: absolute; top: 48%; left: 50%; transform: translate(-50%, -70.7%) }
+.display::before { content: ""; position: absolute; left: 50%; top: calc(48% + 91px); width: 200px; height: 24px; transform: translateX(-50%); background: radial-gradient(ellipse, #10265d47, transparent 66%) }
+#answer { display: flex; gap: 12px; align-items: center; justify-content: center; margin: 0 14px 32px; font: 650 clamp(14px, 1.8vw, 17px)/1.4 "SFMono-Regular", Consolas, monospace; text-align: center }
+#answer span { color: var(--blue); font: 25px/1 sans-serif }
+.choices { padding: 15px 0 0 }
+h1 { margin: 0; font: 400 clamp(42px, 5.4vw, 60px)/1.05 Georgia, "Times New Roman", serif; letter-spacing: -.055em }
+em { color: var(--blue) }
+p { color: var(--muted); margin: 14px 0 24px; max-width: 38ch }
+button { cursor: pointer; justify-content: center; border: 1px solid var(--rule); border-radius: 10px; background: transparent; font: inherit; font-weight: 580; color: inherit; padding: 14px 22px; gap: 9px }
+button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round }
+button:disabled { opacity: .52; cursor: progress }
+button:focus-visible, summary:focus-visible { outline: 3px solid #587bfb; outline-offset: 4px }
+.actions { gap: 10px }
+.blue { flex: 1; color: white; border-color: var(--blue); background: var(--blue) }
+.blue:not(:disabled):hover { background: #093bc2 }
+#classic:hover, #classic[aria-pressed=true] { background: #e9e8df; border-color: #9b9c98 }
+h2 { margin: 32px 0 10px; color: var(--muted) }
+.save { width: 100%; border-width: 1px 0 0; border-radius: 0; padding: 15px 0; justify-content: start }
+.save svg { margin-left: auto }
+.save span { font: 11px/1.45 monospace; border: 1px solid var(--rule); padding: 1px 5px; border-radius: 5px; color: var(--muted) }
+.save:hover { color: var(--blue) }
+#message { min-height: 1.5em; margin: 0; font-size: 13px; max-width: none }
+details { border-top: 1px solid var(--rule); padding: 16px 0 0 }
+summary { width: fit-content; cursor: pointer; font-size: 14px; font-weight: 600 }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; font-size: 15px }
+strong { display: block; color: var(--ink); margin-bottom: 4px }
+code { font-size: .9em; overflow-wrap: anywhere }
+@media (max-width: 720px) {
+  main { width: min(91vw, 460px); padding: 20px 0 }
+  .grid, .steps { display: block; margin: 16px 0 }
+  .choices { padding-top: 24px }
+  .display { min-height: 203px }
+  canvas { width: 267px }
+  .display::before { top: calc(48% + 76px) }
+  .top { margin: 16px 18px 0 }
+  #answer { margin-bottom: 17px }
+  h2 { margin-top: 24px }
+  .actions button { padding: 12px }
+  p { margin: 10px 0 18px }
+}
