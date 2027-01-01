@@ -37,8 +37,10 @@ mkdir -p "$cache"
 scratch=$(mktemp -d "$PWD/build/package.XXXXXXXX")
 trap 'rm -rf "$scratch"' EXIT
 
+# Compile tests and both executables with the same size optimizations.
 flags=(-swift-version 6 -target arm64-apple-macosx13.0 -module-cache-path "$cache"
-       -file-prefix-map "$PWD=." -O -whole-module-optimization)
+       -file-prefix-map "$PWD=." -Osize -whole-module-optimization
+       -Xlinker -dead_strip -Xlinker -x)
 common=(LensRenderer.swift Oracle.swift Wishes.swift Link.swift Shake.swift LoginItem/LaunchRule.swift)
 mkdir "$scratch/ru.lproj"
 cp ru.lproj/Localizable.strings "$scratch/ru.lproj/"

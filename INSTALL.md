@@ -4,7 +4,7 @@ Choose the Mac app if you want to shake the ball or see when Codex finishes. Cho
 
 ## Mac app
 
-**[Download Eightball.dmg](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball.dmg)** · Apple silicon · macOS 13 or later
+**[Download Eightball.dmg](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball.dmg)** · Apple silicon · macOS 13 or later
 
 1. Open the disk image and drag **Eightball** into **Applications**.
 2. Eject the image. Open **Eightball** from **Applications**.
@@ -16,11 +16,11 @@ By default, **Follow Codex** reads local task metadata and **Open and quit with 
 
 **Where did it go?** If you quit the ball, open it from Applications or fully quit and relaunch Codex. If automatic launch stops after an update, open the new app once, then switch **Open and quit with Codex** off and back on.
 
-[See the lights](docs/work.mp4?raw=1) · [See a shake](docs/shake.mp4?raw=1) · [Controls and removal](mac/BUILD.md#controls) · [Alternative ZIP](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball-macOS-arm64.zip)
+[See the lights](docs/work.mp4?raw=1) · [See a shake](docs/shake.mp4?raw=1) · [Controls and removal](mac/BUILD.md#controls) · [Alternative ZIP](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball-macOS-arm64.zip)
 
 ## Codex pet
 
-**[Download the pet ZIP](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball-Codex-Pet.zip)** · Mac and Windows
+**[Download the pet ZIP](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball-Codex-Pet.zip)** · Mac and Windows
 
 1. Unzip the file. Copy the **eightball** folder containing `pet.json` and `spritesheet.png` into your pets directory. Back up an existing copy first.
 2. In Codex, open **Settings → Pets**, refresh, and select **Eightball**.
@@ -32,11 +32,11 @@ By default, **Follow Codex** reads local task metadata and **Open and quit with 
 | Windows | `%USERPROFILE%\.codex\pets\eightball\` |
 | Custom Codex home | `$CODEX_HOME/pets/eightball/` |
 
-The pet loops [BAD IDEA → I’M IN](docs/pet.mp4?raw=1) while idle. Codex controls playback. To change the fortune, unzip [Shuffle](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball-Shuffle.zip), open **Shuffle.html** offline and save a new desktop ZIP. If you used the [Node installer](pet/README.md), use it again to reshuffle. If your web client offers **Upload pet**, choose the [web PNG](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball-Web.png).
+The pet loops [BAD IDEA → I’M IN](docs/pet.mp4?raw=1) while idle. Codex controls playback. To change the fortune, unzip [Shuffle](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball-Shuffle.zip), open **Shuffle.html** offline and save a new desktop ZIP. If you used the [Node installer](pet/README.md), use it again to reshuffle. If your web client offers **Upload pet**, choose the [web PNG](https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball-Web.png).
 
 ## Install from source
 
-For a local install by you or your coding agent, start with a clean checkout of the [1.0 source](https://github.com/gotsomemotionhere/eightball/tree/v1.0). Run just the command for your edition from the repository root.
+For a local install by you or your coding agent, start with a clean checkout of the [1.0.1 source](https://github.com/gotsomemotionhere/eightball/tree/v1.0.1). Run just the command for your edition from the repository root.
 
 | Edition | Command | Requires |
 | --- | --- | --- |

@@ -4,9 +4,9 @@
 
 <p align="center">Shake the Mac app for a second opinion, or keep a little animated pet inside Codex.</p>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/editions.jpg"><img width="100%" src="docs/editions.webp" alt="On the left, shake the 3D Mac app to draw a new answer. On the right, the Codex pet loops BAD IDEA → I’M IN."></picture><br><a href="https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball.dmg"><img width="50%" src="docs/mac.png" alt="Download the 3D Mac app, Apple silicon, macOS 13 or later"></a><a href="https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball-Codex-Pet.zip"><img width="50%" src="docs/pet.png" alt="Download the Codex pet for Mac or Windows"></a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/editions.jpg"><img width="100%" src="docs/editions.webp" alt="On the left, shake the 3D Mac app to draw a new answer. On the right, the Codex pet loops BAD IDEA → I’M IN."></picture><br><a href="https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball.dmg"><img width="50%" src="docs/mac.png" alt="Download the 3D Mac app, Apple silicon, macOS 13 or later"></a><a href="https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball-Codex-Pet.zip"><img width="50%" src="docs/pet.png" alt="Download the Codex pet for Mac or Windows"></a></p>
 
-<p align="center"><a href="INSTALL.md#mac-app">Mac setup</a> &nbsp; &nbsp; <a href="INSTALL.md#codex-pet">Pet setup</a> &nbsp; &nbsp; <a href="https://github.com/gotsomemotionhere/eightball/releases/download/v1.0/Eightball-Shuffle.zip">Shuffle pet fortunes</a></p>
+<p align="center"><a href="INSTALL.md#mac-app">Mac setup</a> &nbsp; &nbsp; <a href="INSTALL.md#codex-pet">Pet setup</a> &nbsp; &nbsp; <a href="https://github.com/gotsomemotionhere/eightball/releases/download/v1.0.1/Eightball-Shuffle.zip">Shuffle pet fortunes</a></p>
 
 <a name="film"></a>
 
@@ -22,4 +22,4 @@ https://github.com/user-attachments/assets/1aa90d33-632d-41ca-bfc4-2cf09400783a
 
 <p align="center"><a href="INSTALL.md#install-from-source">Build locally</a> &nbsp; · &nbsp; <a href="mac/BUILD.md#codex-status">Privacy</a> &nbsp; · &nbsp; <a href="INSTALL.md#verify-the-downloads">Checksums</a></p>
 
-<p align="center"><sub>The <a href="LICENSE">MIT License</a> covers original Eightball code and assets, including <a href="https://github.com/gotsomemotionhere/eightball/releases/tag/v1.0">v1.0</a>.<br>The excerpt from <em>Interstate 60</em> in the film is excluded.</sub></p>
+<p align="center"><sub>The <a href="LICENSE">MIT License</a> covers original Eightball code and assets, including <a href="https://github.com/gotsomemotionhere/eightball/releases/tag/v1.0.1">v1.0.1</a>.<br>The excerpt from <em>Interstate 60</em> in the film is excluded.</sub></p>
